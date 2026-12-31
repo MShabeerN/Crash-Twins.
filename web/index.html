@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Crash Twins: Stafford County</title>
+<link rel="stylesheet" href="lib/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="map" aria-label="Map of Stafford County roads"></div>
+
+<section id="panel" aria-label="Map controls">
+  <header><h1>Crash Twins</h1><p>Where Stafford’s next serious crash is most likely</p></header>
+  <div class="search">
+    <input id="q" type="search" placeholder="Search a road" autocomplete="off" aria-label="Search a road">
+    <ul id="hits" hidden></ul>
+  </div>
+  <div class="seg" role="group" aria-label="What to show">
+    <button id="mSerious" aria-pressed="true">Serious crashes</button>
+    <button id="mHour" aria-pressed="false">Any crash, by hour</button>
+  </div>
+  <div id="time" hidden>
+    <div class="row"><output id="clock"></output>
+      <div class="seg small" role="group" aria-label="Day">
+        <button id="dWeek" aria-pressed="true">Weekday</button><button id="dEnd" aria-pressed="false">Weekend</button>
+      </div></div>
+    <input id="hour" type="range" min="0" max="23" value="17" aria-label="Hour of day">
+    <label class="check"><input id="rain" type="checkbox"> It’s raining</label>
+    <p id="hourNote"></p>
+  </div>
+  <div class="row two">
+    <label>Near<select id="school"><option value="">All of Stafford</option></select></label>
+    <label class="check"><input id="local" type="checkbox"> Leave out I-95</label>
+  </div>
+  <ul id="legend"></ul>
+  <details id="listBox"><summary id="listTitle">Riskiest roads</summary><p class="soft" id="listNote"></p><ol id="list"></ol></details>
+</section>
+
+<div id="views" class="seg small" role="group" aria-label="Map style">
+  <button id="vMap" aria-pressed="true">Map</button><button id="vSat" aria-pressed="false">Satellite</button>
+  <button id="vDots" aria-pressed="false">Past serious crashes</button>
+</div>
+
+<aside id="card" hidden aria-live="polite"><button id="close" aria-label="Close">×</button><div id="body"></div></aside>
+<p id="offline" hidden>Street map unavailable, so only the measured roads are drawn. Connect to the internet for the full map.</p>
+
+<script src="lib/maplibre-gl.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
