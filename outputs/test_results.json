@@ -1,0 +1,449 @@
+{
+ "where": {
+  "segments": 3241,
+  "miles": 784.9,
+  "later_serious_crashes": 253,
+  "caught_percent": {
+   "Past serious crashes only": {
+    "2%": 29.1,
+    "5%": 46.2,
+    "10%": 58.1
+   },
+   "Busiest roads": {
+    "2%": 30.0,
+    "5%": 53.7,
+    "10%": 68.8
+   },
+   "Counting every past crash": {
+    "2%": 35.9,
+    "5%": 57.3,
+    "10%": 72.3
+   },
+   "Our model": {
+    "2%": 31.8,
+    "5%": 56.9,
+    "10%": 74.3
+   }
+  },
+  "lead_at_10_percent": {
+   "Past serious crashes only": [
+    16.2,
+    11.0,
+    21.3
+   ],
+   "Busiest roads": [
+    5.5,
+    1.5,
+    9.4
+   ],
+   "Counting every past crash": [
+    1.9,
+    -1.2,
+    5.1
+   ]
+  },
+  "any_crash_caught_percent_at_10": {
+   "Counting every past crash": 72.9,
+   "Our model": 72.7
+  },
+  "quiet_roads": {
+   "miles": 667,
+   "later": 65,
+   "top_20_miles_caught": {
+    "Busiest roads": 19,
+    "Counting every past crash": 25,
+    "Our model": 26
+   },
+   "by_chance": 1.9
+  },
+  "without_one_part_at_10_percent": {
+   "traffic": 71.9,
+   "speed limits": 73.9,
+   "curves": 73.1,
+   "crash history on the road": 71.1,
+   "crash history nearby": 74.3
+  }
+ },
+ "when": {
+  "choosing_2021_2023": {
+   "any_crashes": {
+    "crashes": 6393,
+    "times_better_than_no_clock": [
+     1.184,
+     1.168,
+     1.201
+    ],
+    "times_better_than_one_county_clock": [
+     1.014,
+     1.011,
+     1.018
+    ]
+   },
+   "serious_crashes": {
+    "crashes": 262,
+    "times_better_than_no_clock": [
+     1.099,
+     1.028,
+     1.174
+    ],
+    "times_better_than_one_county_clock": [
+     1.076,
+     1.034,
+     1.119
+    ]
+   }
+  },
+  "test_2024_2026": {
+   "any_crashes": {
+    "crashes": 5028,
+    "times_better_than_no_clock": [
+     1.161,
+     1.144,
+     1.179
+    ],
+    "times_better_than_one_county_clock": [
+     1.009,
+     1.005,
+     1.014
+    ]
+   },
+   "serious_crashes": {
+    "crashes": 253,
+    "times_better_than_no_clock": [
+     1.004,
+     0.937,
+     1.076
+    ],
+    "times_better_than_one_county_clock": [
+     1.064,
+     1.018,
+     1.112
+    ]
+   }
+  },
+  "called_quiet": 0.39,
+  "called_average": 1.06,
+  "called_busy": 1.74
+ },
+ "reasons": {
+  "curve": {
+   "own": {
+    "segments": 97,
+    "later_crashes": 317,
+    "times_usual": 2.36,
+    "range": [
+     2.07,
+     2.65
+    ],
+    "held_up": true
+   },
+   "near": {
+    "segments": 518,
+    "later_crashes": 42,
+    "times_usual": 1.15,
+    "range": [
+     0.73,
+     1.61
+    ],
+    "held_up": false
+   }
+  },
+  "ran_off": {
+   "own": {
+    "segments": 81,
+    "later_crashes": 307,
+    "times_usual": 1.84,
+    "range": [
+     1.5,
+     2.34
+    ],
+    "held_up": true
+   },
+   "near": {
+    "segments": 387,
+    "later_crashes": 51,
+    "times_usual": 1.38,
+    "range": [
+     1.05,
+     1.77
+    ],
+    "held_up": true
+   }
+  },
+  "head_on": {
+   "own": {
+    "segments": 90,
+    "later_crashes": 38,
+    "times_usual": 1.16,
+    "range": [
+     0.74,
+     1.63
+    ],
+    "held_up": false
+   },
+   "near": {
+    "segments": 513,
+    "later_crashes": 18,
+    "times_usual": 1.37,
+    "range": [
+     0.82,
+     1.97
+    ],
+    "held_up": false
+   }
+  },
+  "dark_unlit": {
+   "own": {
+    "segments": 77,
+    "later_crashes": 158,
+    "times_usual": 1.3,
+    "range": [
+     1.07,
+     1.59
+    ],
+    "held_up": true
+   },
+   "near": {
+    "segments": 358,
+    "later_crashes": 37,
+    "times_usual": 1.74,
+    "range": [
+     1.28,
+     2.18
+    ],
+    "held_up": true
+   }
+  },
+  "wet": {
+   "own": {
+    "segments": 65,
+    "later_crashes": 261,
+    "times_usual": 1.75,
+    "range": [
+     1.39,
+     2.1
+    ],
+    "held_up": true
+   },
+   "near": {
+    "segments": 298,
+    "later_crashes": 24,
+    "times_usual": 1.28,
+    "range": [
+     0.79,
+     1.84
+    ],
+    "held_up": false
+   }
+  },
+  "intersection": {
+   "own": {
+    "segments": 54,
+    "later_crashes": 376,
+    "times_usual": 1.59,
+    "range": [
+     1.5,
+     1.72
+    ],
+    "held_up": true
+   },
+   "near": {
+    "segments": 445,
+    "later_crashes": 49,
+    "times_usual": 1.47,
+    "range": [
+     1.11,
+     1.76
+    ],
+    "held_up": true
+   }
+  },
+  "angle": {
+   "own": {
+    "segments": 63,
+    "later_crashes": 332,
+    "times_usual": 1.69,
+    "range": [
+     1.54,
+     1.86
+    ],
+    "held_up": true
+   },
+   "near": {
+    "segments": 579,
+    "later_crashes": 36,
+    "times_usual": 1.3,
+    "range": [
+     0.95,
+     1.65
+    ],
+    "held_up": false
+   }
+  },
+  "rear_end": {
+   "own": {
+    "segments": 48,
+    "later_crashes": 235,
+    "times_usual": 1.63,
+    "range": [
+     1.47,
+     1.82
+    ],
+    "held_up": true
+   },
+   "near": {
+    "segments": 74,
+    "later_crashes": 6,
+    "times_usual": 1.45,
+    "range": [
+     0.52,
+     2.77
+    ],
+    "held_up": false
+   }
+  },
+  "night": {
+   "own": {
+    "segments": 42,
+    "later_crashes": 111,
+    "times_usual": 1.19,
+    "range": [
+     0.99,
+     1.42
+    ],
+    "held_up": false
+   },
+   "near": {
+    "segments": 152,
+    "later_crashes": 18,
+    "times_usual": 1.47,
+    "range": [
+     0.94,
+     1.91
+    ],
+    "held_up": false
+   }
+  },
+  "impaired": {
+   "own": {
+    "segments": 72,
+    "later_crashes": 52,
+    "times_usual": 0.95,
+    "range": [
+     0.74,
+     1.18
+    ],
+    "held_up": false
+   },
+   "near": {
+    "segments": 532,
+    "later_crashes": 20,
+    "times_usual": 1.69,
+    "range": [
+     0.96,
+     2.51
+    ],
+    "held_up": false
+   }
+  },
+  "speeding": {
+   "own": {
+    "segments": 56,
+    "later_crashes": 117,
+    "times_usual": 1.68,
+    "range": [
+     1.42,
+     1.92
+    ],
+    "held_up": true
+   },
+   "near": {
+    "segments": 211,
+    "later_crashes": 18,
+    "times_usual": 1.57,
+    "range": [
+     0.89,
+     2.3
+    ],
+    "held_up": false
+   }
+  },
+  "young": {
+   "own": {
+    "segments": 43,
+    "later_crashes": 121,
+    "times_usual": 1.28,
+    "range": [
+     1.04,
+     1.51
+    ],
+    "held_up": true
+   },
+   "near": {
+    "segments": 283,
+    "later_crashes": 36,
+    "times_usual": 1.33,
+    "range": [
+     1.02,
+     1.69
+    ],
+    "held_up": true
+   }
+  },
+  "deer": {
+   "own": {
+    "segments": 93,
+    "later_crashes": 47,
+    "times_usual": 2.04,
+    "range": [
+     1.4,
+     2.82
+    ],
+    "held_up": true
+   },
+   "near": {
+    "segments": 519,
+    "later_crashes": 16,
+    "times_usual": 2.03,
+    "range": [
+     1.09,
+     3.11
+    ],
+    "held_up": true
+   }
+  }
+ },
+ "twins": {
+  "roads_compared": 219,
+  "average_difference_from_twin": 17.8,
+  "average_difference_from_random_similar_road": 19.7,
+  "closer_by": [
+   1.9,
+   0.8,
+   3.0
+  ]
+ },
+ "rain": {
+  "rain_all": [
+   1.96,
+   1.84,
+   2.09
+  ],
+  "rain_serious": [
+   1.75,
+   1.36,
+   2.18
+  ],
+  "heavy_rain_all": [
+   2.73,
+   2.49,
+   2.97
+  ],
+  "heavy_rain_serious": [
+   1.94,
+   1.28,
+   2.76
+  ],
+  "share_of_hours_with_rain": 0.068
+ }
+}
